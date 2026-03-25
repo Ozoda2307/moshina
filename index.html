@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Premium Mashina Poygasi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="phone-frame">
+    <div class="game-container">
+      <div class="top-bar">
+        <h1>Poyga</h1>
+        <button id="pauseBtn">Pause</button>
+      </div>
+
+      <div class="hud">
+        <div class="box">Hisob: <span id="score">0</span></div>
+        <div class="box">Jon: <span id="lives">3</span></div>
+        <div class="box">Level: <span id="level">1</span></div>
+        <div class="box">Coin: <span id="coins">0</span></div>
+        <div class="box">Best: <span id="bestScore">0</span></div>
+        <div class="box">Boss: <span id="bossStatus">Yo‘q</span></div>
+      </div>
+
+      <div class="road" id="road">
+        <div class="sky-glow"></div>
+
+        <div class="grass left-grass"></div>
+        <div class="grass right-grass"></div>
+
+        <div class="road-main"></div>
+
+        <div class="line-group">
+          <div class="line" style="left: 33.33%;"></div>
+          <div class="line" style="left: 66.66%;"></div>
+        </div>
+
+        <div class="trees left-trees" id="leftTrees"></div>
+        <div class="trees right-trees" id="rightTrees"></div>
+
+        <div class="player car-body" id="player">
+          <div class="car-top"></div>
+          <div class="car-glass front"></div>
+          <div class="car-glass back"></div>
+          <div class="wheel wheel-1"></div>
+          <div class="wheel wheel-2"></div>
+          <div class="wheel wheel-3"></div>
+          <div class="wheel wheel-4"></div>
+          <div class="light light-left"></div>
+          <div class="light light-right"></div>
+        </div>
+
+        <div class="nitro-bar-wrap">
+          <div class="nitro-text">Nitro</div>
+          <div class="nitro-bar">
+            <div id="nitroFill"></div>
+          </div>
+        </div>
+
+        <div class="overlay" id="startScreen">
+          <div class="card">
+            <h2 class="premium-title">PREMIUM MASHINA POYGASI</h2>
+            <p>Chap/o‘ng bilan boshqar. Space yoki NITRO bilan tezlash.</p>
+            <p>Coin yig‘, boss mashinadan qoch, rekord o‘rnat.</p>
+            <button id="startBtn">Boshlash</button>
+          </div>
+        </div>
+
+        <div class="overlay hidden" id="countdownScreen">
+          <div class="countdown-number" id="countdownNumber">3</div>
+        </div>
+
+        <div class="overlay hidden" id="pauseScreen">
+          <div class="card">
+            <h2>Pauza</h2>
+            <p>O‘yin to‘xtatildi</p>
+            <button id="resumeBtn">Davom etish</button>
+          </div>
+        </div>
+
+        <div class="overlay hidden" id="gameOverScreen">
+          <div class="card">
+            <h2>O‘yin tugadi</h2>
+            <p>Yakuniy hisob: <span id="finalScore">0</span></p>
+            <p>Eng yaxshi natija: <span id="finalBest">0</span></p>
+            <button id="restartBtn">Qayta boshlash</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="leftBtn">⬅</button>
+        <button id="nitroBtn">NITRO</button>
+        <button id="rightBtn">➡</button>
+      </div>
+
+      <p class="info">Klaviatura: ← →, Space, P</p>
+    </div>
+  </div>
+
+  <audio id="engineSound" loop>
+    <source src="engine.mp3" type="audio/mpeg" />
+  </audio>
+
+  <audio id="coinSound">
+    <source src="coin.mp3" type="audio/mpeg" />
+  </audio>
+
+  <audio id="crashSound">
+    <source src="crash.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
